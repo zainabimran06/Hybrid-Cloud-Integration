@@ -204,6 +204,8 @@ SQS	Available	Message queue simulation
 SNS	Available	Notification service simulation
 DynamoDB	Available	NoSQL database simulation
 
+“Copy ipsec/ipsec.secrets.example to ipsec/ipsec.secrets and set your own PSK.”
+
 Technologies Used
 Cisco IOS 15.4 — Router configuration, IPsec/IKEv1
 Cisco Packet Tracer — On-premise network simulation
