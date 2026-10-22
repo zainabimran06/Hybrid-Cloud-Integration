@@ -1,0 +1,6 @@
+*.secrets
+.env
+*.pem
+*.key
+*.p12
+*.tar

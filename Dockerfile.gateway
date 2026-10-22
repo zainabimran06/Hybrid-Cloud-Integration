@@ -1,0 +1,16 @@
+FROM ubuntu:22.04
+
+ENV DEBIAN_FRONTEND=noninteractive
+
+RUN apt-get update && \
+    apt-get install -y strongswan strongswan-pki libcharon-extra-plugins iproute2 iputils-ping && \
+    apt-get clean
+
+COPY ipsec/ipsec.conf /etc/ipsec.conf
+COPY ipsec/ipsec.secrets /etc/ipsec.secrets
+COPY ipsec/strongswan.conf /etc/strongswan.conf
+
+RUN chmod 600 /etc/ipsec.secrets
+
+CMD ["ipsec", "start", "--nofork"]
+# Build version: v2-ubuntu-strongswan
